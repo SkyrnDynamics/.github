@@ -1,5 +1,5 @@
  <div align="center">
-  <img src="https://skyrndynamics.in/_next/image?url=%2Fskyrn-removebg-preview.png&w=96&q=75" alt="Skyrn Dynamics Logo" width="110" />
+  <img src="https://skyrndynamics.in/_next/image?url=%2Fskyrn-removebg-preview.png&w=150&q=75" alt="Skyrn Dynamics Logo" width="110" />
 
   # SKYRN DYNAMICS
 
